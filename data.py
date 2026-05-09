@@ -7,6 +7,9 @@ class UserData:
     no_password = {"email": "serafima_orlova_42@yandex.ru",
                      "name": "Серафима"}
     
+    no_name = {"email": "serafima_orlova_42@yandex.ru",
+                 "password": "Seo12345"}
+    
     all_filed = {"email": "serafima_orlova_42@yandex.ru",
                  "password": "Seo12345",
                  "name": "Серафима"}
